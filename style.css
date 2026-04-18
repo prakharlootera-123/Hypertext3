@@ -1,0 +1,68 @@
+:root {
+    --bg-color: #e0e5ec;
+    --shadow-light: rgba(255, 255, 255, 0.8);
+    --shadow-dark: rgba(163, 177, 198, 0.6);
+}
+
+body {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+.player {
+    width: 320px;
+    padding: 25px;
+    border-radius: 30px;
+    background: var(--bg-color);
+    box-shadow: 9px 9px 16px var(--shadow-dark), -9px -9px 16px var(--shadow-light);
+    text-align: center;
+}
+
+.img-area {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--bg-color);
+    box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light);
+}
+
+.img-area img { width: 100%; height: 100%; object-fit: cover; }
+
+.btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background: var(--bg-color);
+    box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light);
+    color: #777;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:active {
+    box-shadow: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+    color: #4a90e2;
+}
+
+.progress-area {
+    height: 6px;
+    width: 100%;
+    background: #ced4da;
+    border-radius: 50px;
+    margin: 30px 0;
+    cursor: pointer;
+}
+
+.progress-bar {
+    height: inherit;
+    width: 30%; /* Dynamic */
+    background: #4a90e2;
+    border-radius: inherit;
+}
